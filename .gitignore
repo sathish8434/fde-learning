@@ -1,0 +1,3 @@
+*.db
+invoicecopy.csv
+__pycache__/
