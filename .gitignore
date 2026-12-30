@@ -1,3 +1,5 @@
 *.db
 invoicecopy.csv
 __pycache__/
+.venv/
+.env
